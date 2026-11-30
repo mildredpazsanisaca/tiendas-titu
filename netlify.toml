@@ -1,9 +1,9 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
-# Pipeline simple: en cada push, Netlify arma el sitio y lo publica.
-# Si construir.py encuentra un problema (enlace roto, título o descripción
-# fuera de medida), el armado falla y sigue publicada la versión anterior.
 [build]
   command = "python3 construir.py"
   # Solo se publica esta carpeta: los documentos y PDF del proyecto quedan fuera
   publish = "web-nueva"
+  # El despliegue lo hace GitHub Actions (.github/workflows/netlify.yml).
+  # Salir con 0 cancela el armado automático de Netlify y evita publicar dos veces.
+  ignore = "exit 0"

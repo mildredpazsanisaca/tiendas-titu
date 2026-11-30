@@ -1,0 +1,58 @@
+name: Revisar y desplegar
+
+on:
+  push:
+    branches: [main, desarrollo]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Un solo despliegue a la vez por rama
+concurrency:
+  group: netlify-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  # CI: arma el sitio y falla si construir.py encuentra problemas
+  revisar:
+    name: Armar y revisar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python construir.py
+
+  # CD: solo desde main y solo si la revisión pasó
+  desplegar:
+    name: Desplegar en Netlify
+    needs: revisar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      # Identificador del proyecto en Netlify (no es una contraseña)
+      NETLIFY_SITE_ID: d4112871-6c3f-44f7-a911-c60f59a033c0
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python construir.py
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: Comprobar que existe el token
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ]; then
+            echo "::error::Falta el secreto NETLIFY_AUTH_TOKEN en GitHub"
+            exit 1
+          fi
+      - name: Publicar en Netlify
+        run: >
+          npx --yes netlify-cli@27.20.1 deploy --prod --no-build
+          --dir=web-nueva --message "GitHub Actions ${{ github.sha }}"
