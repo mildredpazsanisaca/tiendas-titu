@@ -317,6 +317,3 @@ form [role="status"] { margin: 0; font-weight: 700; }
 @media (min-width: 960px) {
   .pie__rejilla { grid-template-columns: 1.6fr repeat(4, 1fr); }
 }
-
-/* Ejemplo para mostrar: todas las fotos de cabeza. Para volverlas a su posición, borrar esta regla. */
-img { rotate: 180deg; }
