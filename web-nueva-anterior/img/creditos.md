@@ -1,0 +1,16 @@
+# Créditos de las fotos
+
+Fuente: Unsplash (resultados con filtro de licencia gratuita). Licencia: https://unsplash.com/license
+Son fotos de referencia: no muestran tiendas ni productos de TiTu.
+
+| Archivo | Uso | Origen |
+|---|---|---|
+| abarrotes.jpg | Abarrotes | https://images.unsplash.com/photo-1695245503558-5cdb37f49092 |
+| lacteos.jpg | Lácteos y huevos | https://images.unsplash.com/photo-1576186726115-4d51596775d1 |
+| frutas-verduras.jpg | Frutas y verduras | https://images.unsplash.com/photo-1697250273197-6b604dcdb95a |
+| carnes.jpg | Carnes y embutidos | https://images.unsplash.com/photo-1789925941783-c9145f82d8e7 |
+| panaderia.jpg | Panadería | https://images.unsplash.com/photo-1677290632804-c61de398c729 |
+| bebidas.jpg | Bebidas | https://images.unsplash.com/photo-1634175885790-7e4d54e8b1d9 |
+| limpieza.jpg | Limpieza del hogar | https://images.unsplash.com/photo-1563453392212-326f5e854473 |
+| cuidado-personal.jpg | Cuidado personal | https://images.unsplash.com/photo-1655892810227-c0cffe1d9717 |
+| cajas.jpg | Cajas para pedidos | https://images.unsplash.com/photo-1700165644892-3dd6b67b25bc |

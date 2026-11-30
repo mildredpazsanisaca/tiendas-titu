@@ -1,0 +1,37 @@
+    <section class="encabezado-pagina">
+      <div class="encabezado-pagina__texto"><h1>Trabaja en Tiendas TiTu</h1><p>Buscamos personas que quieran atender bien en su barrio.</p></div>
+      <img src="img/equipo.jpg" alt="Colaborador ordenando una percha">
+    </section>
+
+    <section class="bloque bloque--gris" id="empleo">
+      <div class="ancho empleo">
+        <div>
+          <h2>Postula en dos minutos</h2>
+          <p>Completa tus datos y envía tu postulación por WhatsApp.</p>
+          <p>Después de enviar el mensaje, adjunta tu hoja de vida en el mismo chat.</p>
+          <p class="nota">Los puestos de la lista son de ejemplo.</p>
+        </div>
+        <div class="empleo__tarjeta">
+          <form class="postulacion" hidden>
+            <label for="p-nombre">Nombre y apellido</label>
+            <input id="p-nombre" name="nombre" type="text" autocomplete="name" maxlength="80" required>
+            <label for="p-ciudad">Sector donde vives</label>
+            <input id="p-ciudad" name="sector" type="text" autocomplete="address-level3" maxlength="60" required>
+            <label for="p-puesto">Puesto</label>
+            <select id="p-puesto" name="puesto" required>
+              <option value="">Elige un puesto</option>
+              <option>Caja y atención al cliente</option>
+              <option>Reposición y bodega</option>
+              <option>Encargado de tienda</option>
+              <option>Reparto de pedidos a negocios</option>
+            </select>
+            <label for="p-experiencia">Experiencia (opcional)</label>
+            <textarea id="p-experiencia" name="experiencia" rows="3" maxlength="400"></textarea>
+            <button type="submit" class="boton boton--wa boton--grande"><svg aria-hidden="true"><use href="#wa"/></svg> Enviar postulación</button>
+            <p class="postulacion__privacidad">Esta página no guarda tus datos: solo los escribe en tu mensaje de WhatsApp. Tú decides si lo envías.</p>
+            <p class="postulacion__estado" role="status"></p>
+          </form>
+          <noscript><p><a class="boton boton--wa boton--grande" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20quiero%20postular%20a%20un%20puesto%20de%20trabajo">Postular por WhatsApp</a></p></noscript>
+        </div>
+      </div>
+    </section>

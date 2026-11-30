@@ -1,0 +1,59 @@
+    <section class="encabezado-pagina">
+      <div class="encabezado-pagina__texto"><h1>Tu opinión nos importa</h1><p>¿Cómo te atendimos? Cuéntanos lo bueno y lo que debemos mejorar: queremos escucharte.</p></div>
+      <img src="img/clienta.jpg" alt="Clienta eligiendo productos con una canasta">
+    </section>
+
+    <section class="bloque bloque--gris" id="encuesta">
+      <div class="ancho ancho--angosto">
+        <h2 class="solo-lector">Encuesta de atención</h2>
+        <ul class="confianza-lista">
+          <li><svg aria-hidden="true"><use href="#visto"/></svg>Toma un par de minutos</li>
+          <li><svg aria-hidden="true"><use href="#visto"/></svg>No pedimos tu nombre</li>
+          <li><svg aria-hidden="true"><use href="#visto"/></svg>Tú decides si la envías</li>
+        </ul>
+        <div class="encuesta__tarjeta">
+          <form class="encuesta" hidden>
+            <div class="avance"><label for="e-avance" class="avance__texto">0 de 8 preguntas obligatorias respondidas</label><progress id="e-avance" max="8" value="0"></progress></div>
+            <label for="e-tienda">¿En qué tienda te atendieron?</label>
+            <select id="e-tienda" name="tienda" required>
+              <option value="">Elige una tienda</option>
+            </select>
+            <fieldset><legend>¿Cómo te atendió el personal?</legend><div class="opciones"><label class="opcion"><input type="radio" name="atencion" value="Excelente" required><span>Excelente</span></label><label class="opcion"><input type="radio" name="atencion" value="Buena"><span>Buena</span></label><label class="opcion"><input type="radio" name="atencion" value="Regular"><span>Regular</span></label><label class="opcion"><input type="radio" name="atencion" value="Mala"><span>Mala</span></label><label class="opcion"><input type="radio" name="atencion" value="Muy mala"><span>Muy mala</span></label></div></fieldset>
+            <fieldset><legend>¿Te saludaron y fueron amables?</legend><div class="opciones"><label class="opcion"><input type="radio" name="amabilidad" value="Sí" required><span>Sí</span></label><label class="opcion"><input type="radio" name="amabilidad" value="Más o menos"><span>Más o menos</span></label><label class="opcion"><input type="radio" name="amabilidad" value="No"><span>No</span></label></div></fieldset>
+            <fieldset><legend>Cuando necesitaste ayuda, ¿te la dieron?</legend><div class="opciones"><label class="opcion"><input type="radio" name="ayuda" value="Sí" required><span>Sí</span></label><label class="opcion"><input type="radio" name="ayuda" value="No"><span>No</span></label><label class="opcion"><input type="radio" name="ayuda" value="No la necesité"><span>No la necesité</span></label></div></fieldset>
+            <fieldset><legend>¿Encontraste los productos que buscabas?</legend><div class="opciones"><label class="opcion"><input type="radio" name="productos" value="Sí, todos" required><span>Sí, todos</span></label><label class="opcion"><input type="radio" name="productos" value="Solo algunos"><span>Solo algunos</span></label><label class="opcion"><input type="radio" name="productos" value="No"><span>No</span></label></div></fieldset>
+            <label for="e-faltante">¿Qué producto te faltó? (opcional)</label>
+            <input id="e-faltante" name="faltante" type="text" maxlength="100" autocomplete="off">
+            <fieldset><legend>¿Cómo fue la espera en la caja?</legend><div class="opciones"><label class="opcion"><input type="radio" name="espera" value="Rápida" required><span>Rápida</span></label><label class="opcion"><input type="radio" name="espera" value="Aceptable"><span>Aceptable</span></label><label class="opcion"><input type="radio" name="espera" value="Demorada"><span>Demorada</span></label></div></fieldset>
+            <fieldset><legend>¿La tienda estaba limpia y ordenada?</legend><div class="opciones"><label class="opcion"><input type="radio" name="limpieza" value="Sí" required><span>Sí</span></label><label class="opcion"><input type="radio" name="limpieza" value="Más o menos"><span>Más o menos</span></label><label class="opcion"><input type="radio" name="limpieza" value="No"><span>No</span></label></div></fieldset>
+            <fieldset><legend>¿Volverías a esta tienda?</legend><div class="opciones"><label class="opcion"><input type="radio" name="regreso" value="Sí" required><span>Sí</span></label><label class="opcion"><input type="radio" name="regreso" value="Tal vez"><span>Tal vez</span></label><label class="opcion"><input type="radio" name="regreso" value="No"><span>No</span></label></div></fieldset>
+            <label for="e-comentario">¿Deseas comentarnos algo más? (opcional)</label>
+            <textarea id="e-comentario" name="comentario" rows="4" maxlength="400" placeholder="Escribe aquí tu sugerencia o comentario"></textarea>
+            <button type="submit" class="boton boton--wa boton--grande"><svg aria-hidden="true"><use href="#wa"/></svg> Enviar mi opinión</button>
+            <p class="encuesta__privacidad">No pedimos tu nombre en el formulario, pero WhatsApp mostrará tu número a quien reciba el mensaje.</p>
+            <p class="encuesta__estado" role="status"></p>
+          </form>
+          <noscript><p><a class="boton boton--wa" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20quiero%20opinar%20sobre%20la%20atenci%C3%B3n">Opinar por WhatsApp</a></p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque"><div class="ancho">
+        <div class="sugerencia" id="sugerir">
+          <div>
+            <h3>¿No encuentras un producto en TiTu?</h3>
+            <p>Cuéntanos cuál te hace falta y lo tendremos en cuenta para nuestro surtido.</p>
+          </div>
+          <form class="sugerencia__form" hidden>
+            <label for="s-producto">Producto que buscas</label>
+            <input id="s-producto" name="producto" type="text" maxlength="80" placeholder="Ejemplo: avena en hojuelas" autocomplete="off" required>
+            <label for="s-detalle">Marca o tamaño (opcional)</label>
+            <input id="s-detalle" name="detalle" type="text" maxlength="80" autocomplete="off">
+            <label for="s-ciudad">Tu sector (opcional)</label>
+            <input id="s-ciudad" name="sector" type="text" maxlength="60" autocomplete="address-level3">
+            <button type="submit" class="boton boton--wa boton--grande"><svg aria-hidden="true"><use href="#wa"/></svg> Enviar sugerencia</button>
+            <p class="sugerencia__estado" role="status"></p>
+          </form>
+          <noscript><p><a class="boton boton--wa" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20quiero%20sugerir%20un%20producto">Sugerir por WhatsApp</a></p></noscript>
+        </div>
+    </div></section>

@@ -1,0 +1,12 @@
+<svg class="sprite" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.9a9.1 9.1 0 0 0-7.8 13.8L3 21.1l4.5-1.2A9.1 9.1 0 1 0 12 2.9Z"/>
+      <path fill="currentColor" d="M9.1 7.4c.3 0 .5 0 .7.4l.9 2.1c.1.2.1.4-.1.6l-.6.8c.8 1.5 1.9 2.6 3.5 3.3l.7-.8c.2-.2.4-.2.6-.1l2 1c.3.1.4.3.3.7-.2 1.1-1.2 1.8-2.2 1.8-3.4-.2-7.5-4.2-7.6-7.4 0-1.1.7-2.4 1.8-2.4Z"/>
+    </symbol>
+    <symbol id="opinion" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 6.7a4.5 4.5 0 0 1 8 2.8C20 15.4 12 20 12 20Z" fill="currentColor"/></symbol>
+    <symbol id="visto" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="escudo" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5c0 4.7 3 8.3 7.5 10 4.5-1.7 7.5-5.3 7.5-10V6L12 3Zm-3.2 9 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="camion" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7M7 19a1.8 1.8 0 1 0 0-3.6A1.8 1.8 0 0 0 7 19Zm10 0a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="caja" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Zm-8 4.5 8 4.5 8-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  </svg>

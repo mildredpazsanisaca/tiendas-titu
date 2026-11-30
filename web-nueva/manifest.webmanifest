@@ -1,0 +1,16 @@
+{
+  "name": "Tiendas TiTu",
+  "short_name": "TiTu",
+  "lang": "es-EC",
+  "start_url": "./index.html",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#143A96",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M20 8h38a4 4 0 0 1 4 4v40a4 4 0 0 1-4 4H20L2 32z' fill='%23FFC800'/%3E%3Ccircle cx='17' cy='32' r='5' fill='%23fff'/%3E%3Ctext x='42' y='43' font-family='Arial' font-size='30' font-weight='900' text-anchor='middle' fill='%23101C47'%3ETi%3C/text%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+    <section class="encabezado-pagina">
+      <div class="encabezado-pagina__texto"><h1>Tu TiTu cerca de casa</h1><p>48 tiendas en Guayaquil, abiertas de lunes a domingo de 08:00 a 21:00.</p></div>
+      <img src="img/pasillo.jpg" alt="Clienta con su carrito en un pasillo de una tienda">
+    </section>
+
+    <section class="bloque bloque--gris" id="tiendas">
+      <div class="ancho tiendas">
+        <div class="tiendas__intro">
+          <h2>Busca tu tienda</h2>
+          <p>Busca por sector, zona o calle. Si no aparece la tuya, escríbenos y te enviamos la ubicación.</p>
+          <div class="buscador" hidden>
+            <label for="busqueda">Sector o calle</label>
+            <input id="busqueda" type="search" placeholder="Ejemplo: Alborada" autocomplete="off">
+          </div>
+          <a class="boton boton--wa" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#wa"/></svg> Pedir ubicación
+          </a>
+        </div>
+        <div>
+          <figure class="mapa">
+            <iframe id="mapa" title="Mapa de Google: Guayaquil" src="https://www.google.com/maps?q=Guayaquil%2C+Ecuador&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <figcaption aria-live="polite">Elige una tienda para verla en el mapa.</figcaption>
+          </figure>
+          <p class="cuenta-tiendas" role="status">48 tiendas en Guayaquil</p>
+          <ul class="locales" tabindex="0" aria-label="Lista de tiendas"></ul>
+          <noscript><p>Activa JavaScript para ver la lista o pide la ubicación por WhatsApp.</p></noscript>
+          <p class="sin-resultados" aria-live="polite"></p>
+          <p class="nota">Las direcciones son de ejemplo: el mapa puede no mostrar el punto exacto.</p>
+        </div>
+      </div>
+    </section>

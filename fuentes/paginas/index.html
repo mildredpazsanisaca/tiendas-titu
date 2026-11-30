@@ -1,0 +1,129 @@
+    <section class="portada">
+      <div class="portada__texto">
+        <h1>Calidad que rinde, <em>precios que alcanzan</em></h1>
+        <p>En Tiendas TiTu pagas por el producto, no por la publicidad.</p>
+        <div class="portada__botones">
+          <a class="boton boton--wa boton--grande" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg> Escríbenos por WhatsApp</a>
+          <a class="boton boton--linea boton--grande" href="#precios">Ver precios</a>
+        </div>
+        <ul class="portada__pruebas">
+          <li><svg aria-hidden="true"><use href="#visto"/></svg>Marca propia probada a ciegas</li>
+          <li><svg aria-hidden="true"><use href="#visto"/></svg>Si no te convence, te devolvemos tu dinero</li>
+        </ul>
+      </div>
+      <div class="portada__foto">
+        <img src="img/portada.jpg" width="1600" height="900" alt="Colaborador de tienda con una caja de tomates empacados" fetchpriority="high">
+        <p class="precio-sello"><span>Leche 1 L</span><strong>$0,89</strong><small>precio de ejemplo</small></p>
+      </div>
+    </section>
+
+    <section class="cifras" aria-label="Tiendas TiTu en cifras">
+      <ul class="ancho">
+        <li><strong>48</strong> tiendas en Guayaquil</li>
+        <li><strong>550</strong> productos bien escogidos</li>
+        <li><strong><small>hasta</small> 40&nbsp;%</strong> de ahorro frente a marcas líderes</li>
+        <li><strong>70&nbsp;%</strong> del surtido es marca TiTu</li>
+      </ul>
+    </section>
+
+    <section class="novedades" id="nuevos" aria-labelledby="titulo-nuevos" hidden>
+      <div class="ancho novedades__cabeza">
+        <h2 id="titulo-nuevos">Recién llegados</h2>
+        <button type="button" class="novedades__pausa" aria-pressed="false">Pausar</button>
+      </div>
+      <div class="novedades__ventana">
+        <div class="novedades__cinta"></div>
+      </div>
+      <p class="ancho novedades__nota">Novedades y precios de ejemplo.</p>
+    </section>
+
+    <section class="bloque" id="precios">
+      <div class="ancho">
+        <div class="titular">
+          <h2>Precios claros, todo el año</h2>
+          <p>Todo viene empacado: no vendemos nada al granel. Ves lo que cuesta cada empaque y cuánto sale por kilo o litro.</p>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar productos" hidden>
+          <button type="button" data-filtro="todo" aria-pressed="true">Todo</button>
+          <button type="button" data-filtro="nuevo" aria-pressed="false">Recién llegados</button>
+          <button type="button" data-filtro="despensa" aria-pressed="false">Despensa y bebidas</button>
+          <button type="button" data-filtro="frescos" aria-pressed="false">Frescos</button>
+          <button type="button" data-filtro="hogar" aria-pressed="false">Hogar y cuidado</button>
+        </div>
+        <ul class="productos">
+          <li class="producto" data-nuevo data-grupo="despensa"><div class="producto__foto"><span class="etiqueta-nuevo">Nuevo</span><img src="img/panaderia.jpg" width="700" height="440" alt="Pan de molde en su funda" loading="lazy"></div><h3>Pan de molde</h3><p>TiTu · funda de 500 g</p><strong>$1,40</strong><small>$2,80 por kg</small></li>
+          <li class="producto" data-nuevo data-grupo="despensa"><div class="producto__foto"><span class="etiqueta-nuevo">Nuevo</span><img src="img/bebidas.jpg" width="700" height="1050" alt="Botella de jugo entre naranjas" loading="lazy"></div><h3>Jugo de fruta</h3><p>TiTu · botella de 1 L</p><strong>$1,19</strong><small>$1,19 por litro</small></li>
+          <li class="producto" data-nuevo data-grupo="hogar"><div class="producto__foto"><span class="etiqueta-nuevo">Nuevo</span><img src="img/cuidado-personal.jpg" width="700" height="467" alt="Botella blanca con dosificador" loading="lazy"></div><h3>Jabón líquido</h3><p>TiTu · botella de 500 ml</p><strong>$1,50</strong><small>$3,00 por litro</small></li>
+          <li class="producto" data-grupo="despensa"><div class="producto__foto"><img src="img/abarrotes.jpg" width="700" height="467" alt="Funda de papel cerrada" loading="lazy"></div><h3>Arroz blanco</h3><p>TiTu · funda de 2 kg</p><strong>$2,29</strong><small>$1,15 por kg</small></li>
+          <li class="producto" data-grupo="frescos"><div class="producto__foto"><img src="img/lacteos.jpg" width="700" height="875" alt="Botella cerrada de leche" loading="lazy"></div><h3>Leche entera</h3><p>TiTu · botella de 1 L</p><strong>$0,89</strong><small>$0,89 por litro</small></li>
+          <li class="producto" data-grupo="frescos"><div class="producto__foto"><img src="img/frutas-verduras.jpg" width="700" height="1050" alt="Naranjas en una malla" loading="lazy"></div><h3>Naranjas</h3><p>Malla de 2 kg</p><strong>$2,40</strong><small>$1,20 por kg</small></li>
+          <li class="producto" data-grupo="frescos"><div class="producto__foto"><img src="img/carnes.jpg" width="700" height="525" alt="Carne en bandejas selladas" loading="lazy"></div><h3>Carne de res</h3><p>TiTu · bandeja de 500 g</p><strong>$2,80</strong><small>$5,60 por kg</small></li>
+          <li class="producto" data-grupo="hogar"><div class="producto__foto"><img class="foco-derecha" src="img/limpieza.jpg" width="600" height="400" alt="Mano con guante sosteniendo un atomizador" loading="lazy"></div><h3>Limpiador</h3><p>TiTu · atomizador de 500 ml</p><strong>$0,99</strong><small>$1,98 por litro</small></li>
+        </ul>
+        <p class="solo-lector" id="aviso-filtro" aria-live="polite"></p>
+        <div class="cierre">
+          <p>Precios y novedades de ejemplo; fotos referenciales.</p>
+          <a class="boton boton--wa boton--grande" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg> Pregunta por un producto</a>
+          <p><a class="enlace" href="opinion.html#sugerir">¿No encuentras un producto? Sugiérelo</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque bloque--azul" id="marca">
+      <div class="ancho">
+        <div class="titular">
+          <h2>Pagas menos sin bajar la calidad</h2>
+          <p>Un surtido limitado nos permite comprar más de cada producto y cobrarte menos.</p>
+        </div>
+        <ul class="razones">
+          <li><svg aria-hidden="true"><use href="#visto"/></svg><h3>Probado a ciegas</h3><p>Comparamos cada producto con las marcas líderes antes de venderlo.</p></li>
+          <li><svg aria-hidden="true"><use href="#escudo"/></svg><h3>Garantía TiTu</h3><p>Si un producto de nuestra marca no te convence, recuperas tu dinero con tu comprobante.</p></li>
+          <li><svg aria-hidden="true"><use href="#camion"/></svg><h3>Directo del productor</h3><p>Compramos a fabricantes y productores locales, sin intermediarios.</p></li>
+          <li><svg aria-hidden="true"><use href="#caja"/></svg><h3>Tienda sencilla</h3><p>Exhibimos en las cajas de origen y casi no pagamos publicidad.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bloque bloque--gris" aria-labelledby="titulo-accesos">
+      <div class="ancho">
+        <div class="titular"><h2 id="titulo-accesos">Estamos para ti</h2></div>
+        <ul class="accesos">
+          <li><a href="tiendas.html"><img src="img/pasillo.jpg" width="900" height="600" alt="" loading="lazy"><span><strong>Encuentra tu tienda</strong>Mapa y cómo llegar</span></a></li>
+          <li><a href="opinion.html"><img src="img/clienta.jpg" width="1400" height="933" alt="" loading="lazy"><span><strong>Tu opinión nos importa</strong>Cuéntanos cómo te atendimos</span></a></li>
+          <li><a href="empleo.html"><img src="img/equipo.jpg" width="1400" height="788" alt="" loading="lazy"><span><strong>Trabaja con nosotros</strong>Postula por WhatsApp</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bloque" id="negocios">
+      <div class="ancho">
+        <div class="negocios">
+          <img src="img/cajas.jpg" width="700" height="467" alt="Cajas de cartón para pedidos" loading="lazy">
+          <div>
+            <h2>¿Compras para tu negocio?</h2>
+            <p>Tiendas, restaurantes y emprendimientos de comida: te damos precios por volumen y entregamos tu pedido.</p>
+            <a class="boton boton--wa boton--grande" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20tengo%20un%20negocio%20y%20quiero%20precios%20por%20volumen" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#wa"/></svg> Quiero precios por volumen
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque bloque--gris" id="preguntas">
+      <div class="ancho ancho--angosto">
+        <div class="titular"><h2>Preguntas frecuentes</h2></div>
+        <details><summary>¿Por qué sus precios son tan bajos?</summary><p>Ahorramos en operación, no en calidad: surtido limitado, compra directa a fabricantes, tiendas sencillas y poca publicidad.</p></details>
+        <details><summary>¿Qué es la marca TiTu?</summary><p>Es nuestra marca propia, fabricada por productores locales y hasta 40&nbsp;% más barata que las marcas líderes.</p></details>
+        <details><summary>¿Hacen entregas a domicilio?</summary><p>Atendemos en tienda y entregamos pedidos de negocios. Consulta disponibilidad en tu zona por WhatsApp.</p></details>
+        <details><summary>¿Cómo funciona la Garantía TiTu?</summary><p>Si un producto de nuestra marca no te convence, llévalo con tu comprobante a cualquier tienda y te devolvemos tu dinero.</p></details>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="ancho">
+        <h2>Recibe las ofertas de la semana en tu WhatsApp</h2>
+        <p>Escríbenos y te respondemos en minutos, de 08:00 a 21:00.</p>
+        <a class="boton boton--wa boton--grande" href="https://wa.me/593990000000?text=Hola%20Tiendas%20TiTu%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg> Escríbenos por WhatsApp</a>
+      </div>
+    </section>
