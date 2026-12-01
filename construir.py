@@ -203,7 +203,7 @@ def pagina(slug, meta, cuerpo, sprite, favicon):
       <div>
         <span class="marca__etiqueta">TiTu</span>
         <p>Calidad que rinde, precios que alcanzan.</p>
-        <p>Calle 1234 Ave 99, Guayaquil<br>Lunes a domingo, de 08:00 a 21:00<br><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp: +593 99 000 0000</a></p>
+        <p>Calle 1234 Ave 99, Guayaquil<br>Lunes a domingo, de 08:00 a 21:00<br><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp: 099 000 0000 (número de ejemplo)</a></p>
       </div>
 %(columnas)s
     </div>
