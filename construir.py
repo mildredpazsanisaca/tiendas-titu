@@ -3,6 +3,7 @@
 Uso:  python construir.py
 Antes de publicar, edita fuentes/config.json (dominio y "publicar": true) y vuelve a ejecutar.
 """
+import base64
 import html
 import io
 import json
@@ -29,6 +30,7 @@ def guardar(nombre, texto):
 CONFIG = json.loads(leer(FUENTES / "config.json"))
 DOMINIO = CONFIG["dominio"].rstrip("/")
 PUBLICAR = CONFIG["publicar"] is True
+SITIO = CONFIG["sitio"].rstrip("/")
 NUMERO = "593990000000"
 NOMBRE = "Tiendas TiTu"
 
@@ -120,6 +122,28 @@ def datos_estructurados(slug, meta):
     return '  <script type="application/ld+json">\n%s\n  </script>\n' % texto.replace("</", "<\\/")
 
 
+def autonomo(texto):
+    """Deja index.html en un solo archivo: estilos, código y fotos van dentro.
+
+    Así se ve igual aunque se abra solo. Los enlaces a las demás páginas apuntan al sitio publicado.
+    """
+    def foto(m):
+        datos = base64.b64encode((SALIDA / m.group(1)).read_bytes()).decode("ascii")
+        return 'src="data:image/jpeg;base64,%s"' % datos
+
+    def enlace(m):
+        ruta = "" if m.group(1) == "index" else m.group(1) + ".html"
+        return 'href="%s/%s%s"' % (SITIO, ruta, m.group(2) or "")
+
+    texto = re.sub(r'href="(%s)\.html(#[^"]*)?"' % "|".join(PAGINAS), enlace, texto)
+    texto = texto.replace('  <link rel="manifest" href="manifest.webmanifest">\n', "")
+    texto = texto.replace('<link rel="stylesheet" href="estilos.css">',
+                          "<style>\n%s\n  </style>" % leer(SALIDA / "estilos.css").strip())
+    texto = texto.replace('<script src="app.js"></script>',
+                          "<script>\n%s\n  </script>" % leer(SALIDA / "app.js").strip())
+    return re.sub(r'src="(img/[^"]+\.jpg)"', foto, texto)
+
+
 def pagina(slug, meta, cuerpo, sprite, favicon):
     archivo = slug + ".html"
     indexable = PUBLICAR and not meta.get("borrador") and slug != "404"
@@ -178,7 +202,7 @@ def pagina(slug, meta, cuerpo, sprite, favicon):
         + datos_estructurados(slug, meta)
         + "</head>\n"
     )
-    guardar(archivo, cabeza + """<body>
+    documento = cabeza + """<body>
   %(sprite)s
 
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -218,7 +242,8 @@ def pagina(slug, meta, cuerpo, sprite, favicon):
 """ % dict(
         sprite=sprite, menu="\n".join(menu), boton=boton("Escríbenos", clases="boton boton--wa cabecera__wa"),
         aviso=aviso, migas=migas, cuerpo=cuerpo.rstrip(), wa=GENERAL, columnas=columnas, anio=date.today().year,
-        flotante=boton("¿Te ayudamos?", clases="boton boton--wa flotante flotante--oculto"), scripts=scripts))
+        flotante=boton("¿Te ayudamos?", clases="boton boton--wa flotante flotante--oculto"), scripts=scripts)
+    guardar(archivo, autonomo(documento) if slug == "index" else documento)
     return indexable
 
 
