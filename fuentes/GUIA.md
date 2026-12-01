@@ -20,7 +20,7 @@ Usa únicamente estos datos. Si algo no está aquí, no lo afirmes: invita a con
 - Ahorro por: surtido limitado, compra en volumen, tiendas sencillas (exhibición en cajas de origen), poca publicidad pagada, equipo que cumple varias funciones.
 - Todo se vende empacado. NO se vende nada al granel.
 - Negocios (tiendas, restaurantes, emprendimientos de comida): precios por volumen y entrega de pedidos. No hay entregas a hogares.
-- Contacto: WhatsApp +593 99 000 0000. Respuesta en minutos dentro del horario.
+- Contacto: WhatsApp 099 000 0000 (número de ejemplo). Respuesta en minutos dentro del horario.
 - Dirección principal: Calle 1234 Ave 99, Guayaquil.
 - Categorías: Abarrotes, Lácteos y huevos, Panadería, Frutas y verduras, Carnes y embutidos, Bebidas, Limpieza del hogar, Cuidado personal, Snacks y dulces, Mascotas.
 - Voz: cercana, honesta, práctica. No digas "lo más barato", "el mejor" ni "oferta irrepetible".
@@ -51,7 +51,7 @@ La primera sección es SIEMPRE el encabezado, con el único `<h1>` de la página
 ```html
 <section class="encabezado-pagina">
   <div class="encabezado-pagina__texto"><h1>Título</h1><p>Una frase.</p></div>
-  <img src="img/pasillo.jpg" width="900" height="600" alt="Descripción real de la foto">
+  <img src="img/mercado.jpg" width="600" height="894" alt="Descripción real de la foto">
 </section>
 ```
 
@@ -104,10 +104,10 @@ Pon 2 o 3 enlaces internos útiles dentro del texto, con palabras descriptivas (
 
 | Archivo | Medidas | Muestra |
 |---|---|---|
-| img/portada.jpg | 1600 x 900 | Colaborador con una caja de tomates empacados |
-| img/pasillo.jpg | 900 x 600 | Clienta con carrito en un pasillo |
-| img/clienta.jpg | 1400 x 933 | Clienta eligiendo productos con una canasta |
-| img/equipo.jpg | 1400 x 788 | Colaborador ordenando una percha |
+| img/portada.jpg | 1200 x 900 | Bolsas de compra |
+| img/mercado.jpg | 600 x 894 | Puesto de frutas y verduras |
+| img/panes.jpg | 600 x 401 | Panes en una vitrina |
+| img/tabla.jpg | 600 x 400 | Carnes sobre una tabla |
 | img/cajas.jpg | 700 x 467 | Cajas de cartón vacías |
 | img/carnes.jpg | 700 x 525 | Carne en bandejas selladas |
 | img/bebidas.jpg | 700 x 1050 | Botella de jugo entre naranjas |

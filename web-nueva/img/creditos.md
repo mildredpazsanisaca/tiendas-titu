@@ -14,7 +14,7 @@ Son fotos de referencia: no muestran tiendas ni productos de TiTu.
 | limpieza.jpg | Limpieza del hogar | https://images.unsplash.com/photo-1563453392212-326f5e854473 |
 | cuidado-personal.jpg | Cuidado personal | https://images.unsplash.com/photo-1655892810227-c0cffe1d9717 |
 | cajas.jpg | Cajas para pedidos | https://images.unsplash.com/photo-1700165644892-3dd6b67b25bc |
-| portada.jpg | Portada | https://images.unsplash.com/photo-1753354868590-81ed82047c4f |
-| equipo.jpg | Empleo | https://images.unsplash.com/photo-1753354868577-39c8302a1a2b |
-| clienta.jpg | Opinión | https://images.unsplash.com/photo-1553531889-56cc480ac5cb |
-| pasillo.jpg | Acceso a tiendas | https://images.unsplash.com/photo-1739300293398-468ba82fd418 |
+| portada.jpg | Portada | https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9 |
+| mercado.jpg | Tiendas y productos | https://images.unsplash.com/photo-1661792218963-d68c87bf6388 |
+| panes.jpg | Opinión, marca y contacto | https://images.unsplash.com/photo-1568254183919-78a4f43a2877 |
+| tabla.jpg | Empleo y nosotros | https://images.unsplash.com/photo-1607623814075-e51df1bdc82f |
